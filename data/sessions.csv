@@ -12,3 +12,4 @@ date,time,status,label,spots_left,filled,revenue,occupancy_pct,note,checked_at
 2026-12-01,07:30,ok,Full,0,12,540,100,,2026-12-01T07:25:04
 2026-12-01,12:00,ok,Full,0,12,540,100,,2026-12-01T11:55:03
 2026-12-02,07:30,ok,10 spots left,10,2,90,16.7,,2026-12-02T07:25:06
+2026-12-02,09:00,ok,12 spots left,12,0,0,0,,2026-12-02T09:00:19
