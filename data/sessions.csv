@@ -33,3 +33,4 @@ date,time,status,label,spots_left,filled,revenue,occupancy_pct,note,checked_at
 2026-12-13,10:30,ok,8 spots left,8,4,180,33.3,,2026-12-13T10:25:03
 2026-12-13,21:00,ok,10 spots left,10,2,90,16.7,,2026-12-13T21:14:07
 2026-12-16,15:00,ok,10 spots left,10,2,90,16.7,,2026-12-16T14:55:03
+2026-12-16,21:00,ok,11 spots left,11,1,45,8.3,,2026-12-16T20:55:33
