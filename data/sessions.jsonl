@@ -77,3 +77,4 @@
 {"date":"2026-12-31","time":"13:30","status":"ok","label":"6 spots left","spots_left":6,"filled":6,"revenue":270,"occupancy_pct":50,"note":"","checked_at":"2026-12-31T13:25:04"}
 {"date":"2026-12-31","time":"19:30","status":"error","checked_at":"2026-12-31T19:28:05"}
 {"date":"2027-01-01","time":"13:30","status":"ok","label":"Full","spots_left":0,"filled":12,"revenue":540,"occupancy_pct":100,"note":"","checked_at":"2027-01-01T13:25:04"}
+{"date":"2027-01-01","time":"19:30","status":"ok","label":"8 spots left","spots_left":8,"filled":4,"revenue":180,"occupancy_pct":33.3,"note":"","checked_at":"2027-01-01T19:25:33"}
